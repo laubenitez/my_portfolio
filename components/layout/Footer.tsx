@@ -298,7 +298,6 @@ export default function Footer() {
     };
 
     const press = () => {
-      if (reduce) return;
       if (mode === "demo") {
         reset();
         mode = "play";
@@ -457,7 +456,7 @@ export default function Footer() {
     };
 
     const start = () => {
-      if (raf || reduce) return;
+      if (raf) return;
       last = performance.now();
       raf = requestAnimationFrame(step);
     };
